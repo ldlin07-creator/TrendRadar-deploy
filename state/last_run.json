@@ -1,7 +1,16 @@
 {
+<<<<<<< HEAD
   "last_run_at": "2026-12-28 21:14:35",
   "last_archive": "jiuyan_20261228_21.json",
   "gap_minutes": 739,
   "status": "ok",
   "updated_at": "2026-12-28 21:14:35"
 }
+=======
+  "last_run_at": "2026-12-28 16:48:42",
+  "last_archive": "20261228_0848.json.gz",
+  "gap_minutes": 170,
+  "status": "gap",
+  "updated_at": "2026-12-28 16:48:42"
+}
+>>>>>>> origin/main
