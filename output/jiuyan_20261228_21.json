@@ -1,0 +1,1668 @@
+{
+  "generated_at": "2026-12-28 21:13:37",
+  "mirror": "多源: 新华财经11+通达信35+东方财富50+华尔街见闻10+渠道归纳51+韭研公社30",
+  "total_fetched": 187,
+  "in_window": 187,
+  "no_time": 0,
+  "source_stat": {
+    "新华财经": 11,
+    "通达信": 35,
+    "东方财富": 50,
+    "华尔街见闻": 10,
+    "渠道归纳": 51,
+    "韭研公社": 30
+  },
+  "errors": [
+    "渠道归纳部分失败:微博:IncompleteRead"
+  ],
+  "themes": [
+    {
+      "theme": "古巴",
+      "hot": 17,
+      "base": 0,
+      "rise": 2.833,
+      "total": 17,
+      "hist_delta": 17,
+      "sources": {
+        "华尔街见闻": 3,
+        "财联社": 2,
+        "今日头条": 11,
+        "韭研公社": 1
+      },
+      "source_count": 4,
+      "discussion": [
+        {
+          "title": "伊朗谴责美国侵略古巴",
+          "url": "https://www.toutiao.com/trending/7723992678073090075/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普称美向古巴投下32枚智能炸弹",
+          "url": "https://www.toutiao.com/trending/7724277524250758719/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴武装力量处于全面战备状态",
+          "url": "https://www.toutiao.com/trending/7724317057315130906/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "学者：美打击古巴是特朗普的政绩秀",
+          "url": "https://www.toutiao.com/trending/7724322201083579944/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴首都哈瓦那上空冒出滚滚白烟",
+          "url": "https://www.toutiao.com/trending/7724256549253791780/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴：将对美国予以军事回应",
+          "url": "https://www.toutiao.com/trending/7724317581431016986/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "中方强烈谴责美对古巴动武",
+          "url": "https://www.toutiao.com/trending/7722408732537343529/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？",
+          "url": "https://www.cls.cn/detail/2574532",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略",
+          "url": "https://wallstreetcn.com/articles/3789045",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        }
+      ]
+    },
+    {
+      "theme": "特朗普",
+      "hot": 9,
+      "base": 0,
+      "rise": 1.5,
+      "total": 9,
+      "hist_delta": 9,
+      "sources": {
+        "华尔街见闻": 3,
+        "财联社": 2,
+        "今日头条": 4
+      },
+      "source_count": 3,
+      "discussion": [
+        {
+          "title": "特朗普称美向古巴投下32枚智能炸弹",
+          "url": "https://www.toutiao.com/trending/7724277524250758719/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普：所有人都视台湾为中国一部分",
+          "url": "https://www.toutiao.com/trending/7724158536858471972/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "学者：美打击古巴是特朗普的政绩秀",
+          "url": "https://www.toutiao.com/trending/7724322201083579944/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "中方回应特朗普称台湾为中国一部分",
+          "url": "https://www.toutiao.com/trending/7723946394256261174/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？",
+          "url": "https://www.cls.cn/detail/2574532",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "url": "https://wallstreetcn.com/articles/3788982",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+          "url": "https://wallstreetcn.com/articles/3789000",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        }
+      ]
+    },
+    {
+      "theme": "对古巴",
+      "hot": 7,
+      "base": 0,
+      "rise": 1.167,
+      "total": 7,
+      "hist_delta": 7,
+      "sources": {
+        "华尔街见闻": 2,
+        "财联社": 1,
+        "今日头条": 3,
+        "韭研公社": 1
+      },
+      "source_count": 4,
+      "discussion": [
+        {
+          "title": "美媒称美对古巴无进一步行动计划",
+          "url": "https://www.toutiao.com/trending/7723772603357249599/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "美国对古巴开打 黄金白银为何不涨",
+          "url": "https://www.toutiao.com/trending/7724322952853851667/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "中方强烈谴责美对古巴动武",
+          "url": "https://www.toutiao.com/trending/7722408732537343529/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "钴的隐秘博弈：美国对古巴战略意图与关键矿产供应链深度解析",
+          "url": "https://www.jiuyangongshe.com/a/20g35m6kgqa",
+          "time": "12-28 20:27",
+          "source": "韭研公社"
+        }
+      ]
+    },
+    {
+      "theme": "打击",
+      "hot": 5,
+      "base": 1,
+      "rise": 0.778,
+      "total": 6,
+      "hist_delta": 6,
+      "sources": {
+        "华尔街见闻": 3,
+        "财联社": 1,
+        "今日头条": 1,
+        "韭研公社": 1
+      },
+      "source_count": 4,
+      "discussion": [
+        {
+          "title": "学者：美打击古巴是特朗普的政绩秀",
+          "url": "https://www.toutiao.com/trending/7724322201083579944/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略",
+          "url": "https://wallstreetcn.com/articles/3789045",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "清朗浦江·公社打击吹票等不良行为专帖",
+          "url": "https://www.jiuyangongshe.com/a/74f858f640b24deebec8116dc4f9e766",
+          "time": "09-01 21:41",
+          "source": "韭研公社"
+        }
+      ]
+    },
+    {
+      "theme": "美国",
+      "hot": 5,
+      "base": 0,
+      "rise": 0.833,
+      "total": 5,
+      "hist_delta": 5,
+      "sources": {
+        "华尔街见闻": 1,
+        "今日头条": 3,
+        "韭研公社": 1
+      },
+      "source_count": 3,
+      "discussion": [
+        {
+          "title": "美国对古巴开打 黄金白银为何不涨",
+          "url": "https://www.toutiao.com/trending/7724322952853851667/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "伊朗谴责美国侵略古巴",
+          "url": "https://www.toutiao.com/trending/7723992678073090075/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴：将对美国予以军事回应",
+          "url": "https://www.toutiao.com/trending/7724317581431016986/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "钴的隐秘博弈：美国对古巴战略意图与关键矿产供应链深度解析",
+          "url": "https://www.jiuyangongshe.com/a/20g35m6kgqa",
+          "time": "12-28 20:27",
+          "source": "韭研公社"
+        }
+      ]
+    }
+  ],
+  "top": [
+    {
+      "theme": "古巴",
+      "hot": 17,
+      "base": 0,
+      "rise": 2.833,
+      "total": 17,
+      "hist_delta": 17,
+      "sources": {
+        "华尔街见闻": 3,
+        "财联社": 2,
+        "今日头条": 11,
+        "韭研公社": 1
+      },
+      "source_count": 4,
+      "discussion": [
+        {
+          "title": "伊朗谴责美国侵略古巴",
+          "url": "https://www.toutiao.com/trending/7723992678073090075/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普称美向古巴投下32枚智能炸弹",
+          "url": "https://www.toutiao.com/trending/7724277524250758719/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴武装力量处于全面战备状态",
+          "url": "https://www.toutiao.com/trending/7724317057315130906/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "学者：美打击古巴是特朗普的政绩秀",
+          "url": "https://www.toutiao.com/trending/7724322201083579944/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴首都哈瓦那上空冒出滚滚白烟",
+          "url": "https://www.toutiao.com/trending/7724256549253791780/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴：将对美国予以军事回应",
+          "url": "https://www.toutiao.com/trending/7724317581431016986/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "中方强烈谴责美对古巴动武",
+          "url": "https://www.toutiao.com/trending/7722408732537343529/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？",
+          "url": "https://www.cls.cn/detail/2574532",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略",
+          "url": "https://wallstreetcn.com/articles/3789045",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        }
+      ]
+    },
+    {
+      "theme": "特朗普",
+      "hot": 9,
+      "base": 0,
+      "rise": 1.5,
+      "total": 9,
+      "hist_delta": 9,
+      "sources": {
+        "华尔街见闻": 3,
+        "财联社": 2,
+        "今日头条": 4
+      },
+      "source_count": 3,
+      "discussion": [
+        {
+          "title": "特朗普称美向古巴投下32枚智能炸弹",
+          "url": "https://www.toutiao.com/trending/7724277524250758719/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普：所有人都视台湾为中国一部分",
+          "url": "https://www.toutiao.com/trending/7724158536858471972/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "学者：美打击古巴是特朗普的政绩秀",
+          "url": "https://www.toutiao.com/trending/7724322201083579944/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "中方回应特朗普称台湾为中国一部分",
+          "url": "https://www.toutiao.com/trending/7723946394256261174/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？",
+          "url": "https://www.cls.cn/detail/2574532",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "url": "https://wallstreetcn.com/articles/3788982",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+          "url": "https://wallstreetcn.com/articles/3789000",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        }
+      ]
+    },
+    {
+      "theme": "对古巴",
+      "hot": 7,
+      "base": 0,
+      "rise": 1.167,
+      "total": 7,
+      "hist_delta": 7,
+      "sources": {
+        "华尔街见闻": 2,
+        "财联社": 1,
+        "今日头条": 3,
+        "韭研公社": 1
+      },
+      "source_count": 4,
+      "discussion": [
+        {
+          "title": "美媒称美对古巴无进一步行动计划",
+          "url": "https://www.toutiao.com/trending/7723772603357249599/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "美国对古巴开打 黄金白银为何不涨",
+          "url": "https://www.toutiao.com/trending/7724322952853851667/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "中方强烈谴责美对古巴动武",
+          "url": "https://www.toutiao.com/trending/7722408732537343529/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "钴的隐秘博弈：美国对古巴战略意图与关键矿产供应链深度解析",
+          "url": "https://www.jiuyangongshe.com/a/20g35m6kgqa",
+          "time": "12-28 20:27",
+          "source": "韭研公社"
+        }
+      ]
+    },
+    {
+      "theme": "打击",
+      "hot": 5,
+      "base": 1,
+      "rise": 0.778,
+      "total": 6,
+      "hist_delta": 6,
+      "sources": {
+        "华尔街见闻": 3,
+        "财联社": 1,
+        "今日头条": 1,
+        "韭研公社": 1
+      },
+      "source_count": 4,
+      "discussion": [
+        {
+          "title": "学者：美打击古巴是特朗普的政绩秀",
+          "url": "https://www.toutiao.com/trending/7724322201083579944/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "time": "12-28 21:13",
+          "source": "财联社"
+        },
+        {
+          "title": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略",
+          "url": "https://wallstreetcn.com/articles/3789045",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "清朗浦江·公社打击吹票等不良行为专帖",
+          "url": "https://www.jiuyangongshe.com/a/74f858f640b24deebec8116dc4f9e766",
+          "time": "09-01 21:41",
+          "source": "韭研公社"
+        }
+      ]
+    },
+    {
+      "theme": "美国",
+      "hot": 5,
+      "base": 0,
+      "rise": 0.833,
+      "total": 5,
+      "hist_delta": 5,
+      "sources": {
+        "华尔街见闻": 1,
+        "今日头条": 3,
+        "韭研公社": 1
+      },
+      "source_count": 3,
+      "discussion": [
+        {
+          "title": "美国对古巴开打 黄金白银为何不涨",
+          "url": "https://www.toutiao.com/trending/7724322952853851667/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "伊朗谴责美国侵略古巴",
+          "url": "https://www.toutiao.com/trending/7723992678073090075/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "古巴：将对美国予以军事回应",
+          "url": "https://www.toutiao.com/trending/7724317581431016986/",
+          "time": "12-28 21:13",
+          "source": "今日头条"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "time": "12-28 21:13",
+          "source": "华尔街见闻"
+        },
+        {
+          "title": "钴的隐秘博弈：美国对古巴战略意图与关键矿产供应链深度解析",
+          "url": "https://www.jiuyangongshe.com/a/20g35m6kgqa",
+          "time": "12-28 20:27",
+          "source": "韭研公社"
+        }
+      ]
+    }
+  ],
+  "by_source": {
+    "新华财经": [
+      {
+        "title": "收评：创业板指跌超2% 银行等板块涨幅居前",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560553758649081856/1",
+        "time": "12-23 15:29",
+        "rank": 1
+      },
+      {
+        "title": "首席债市岁望｜曾羽：2027年债市小幅偏强 波段比追高更重要",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560500494532009984/1",
+        "time": "12-23 14:53",
+        "rank": 2
+      },
+      {
+        "title": "【中经社信号】“单机智能”跃迁“场景智能” 智能化工程机械迈向大规模商业化落地",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558764602268688384/1",
+        "time": "12-23 15:07",
+        "rank": 3
+      },
+      {
+        "title": "世界气象组织：本轮厄尔尼诺强度接近峰值",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560526099654991872/1",
+        "time": "12-23 14:05",
+        "rank": 4
+      },
+      {
+        "title": "午评：创业板指缩量下跌1.06% 光刻机概念股走强",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560500859583700992/1",
+        "time": "12-23 11:53",
+        "rank": 5
+      },
+      {
+        "title": "“追觅概念股”，一字涨停",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560498970058137600/1",
+        "time": "12-23 11:37",
+        "rank": 6
+      },
+      {
+        "title": "我国最长海底公路隧道服务隧道实现贯通",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560478208139649024/1",
+        "time": "12-23 10:23",
+        "rank": 7
+      },
+      {
+        "title": "【前11个月消费品以旧换新带动销售超2.2万亿元】商务部发布的数据显示，1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比增长2.5%。1-11月，消费品以旧换新带动相关商品销售超2.2万亿元，惠及超2.8亿人次。",
+        "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560468328070701056/1",
+        "time": "12-23 09:32",
+        "rank": 8
+      }
+    ],
+    "iFinD+NeoData涨跌幅榜": [
+      {
+        "title": "绿控传动(301655) 涨停（人形机器人·精密传动·空心杯电机·20cm）",
+        "url": "https://guba.eastmoney.com/list,301655.html",
+        "time": "12-23 00:00",
+        "rank": 1
+      },
+      {
+        "title": "德豪润达(002005) 涨停（AI算力·光模块·车载电子·10%）",
+        "url": "https://guba.eastmoney.com/list,002005.html",
+        "time": "12-23 00:00",
+        "rank": 2
+      },
+      {
+        "title": "好当家(600467) 涨停（渔业·水产养殖·预制菜·10%）",
+        "url": "https://guba.eastmoney.com/list,600467.html",
+        "time": "12-23 00:00",
+        "rank": 3
+      },
+      {
+        "title": "银河电子(002519) 涨停（PCB·高多层·服务器·10%）",
+        "url": "https://guba.eastmoney.com/list,002519.html",
+        "time": "12-23 00:00",
+        "rank": 4
+      },
+      {
+        "title": "劲嘉股份(002191) 涨停（包装印刷·预制菜包装·10%）",
+        "url": "https://guba.eastmoney.com/list,002191.html",
+        "time": "12-23 00:00",
+        "rank": 5
+      },
+      {
+        "title": "合富中国(603122) 涨停（房地产服务·商业运营·10%）",
+        "url": "https://guba.eastmoney.com/list,603122.html",
+        "time": "12-23 00:00",
+        "rank": 6
+      },
+      {
+        "title": "东信和平(002017) 涨停（通信设备·应急通信·10%）",
+        "url": "https://guba.eastmoney.com/list,002017.html",
+        "time": "12-23 00:00",
+        "rank": 7
+      },
+      {
+        "title": "安记食品(603696) 涨停（休闲食品·消费修复·肉制品·10%）",
+        "url": "https://guba.eastmoney.com/list,603696.html",
+        "time": "12-23 00:00",
+        "rank": 8
+      }
+    ],
+    "iFinD涨跌幅榜": [
+      {
+        "title": "一彬科技(001278) 涨停（题材待确认）",
+        "url": "https://guba.eastmoney.com/list,001278.html",
+        "time": "12-23 00:00",
+        "rank": 18
+      },
+      {
+        "title": "东鹏控股(003012) 涨停（题材待确认）",
+        "url": "https://guba.eastmoney.com/list,003012.html",
+        "time": "12-23 00:00",
+        "rank": 23
+      },
+      {
+        "title": "顺控发展(003039) 涨停（题材待确认）",
+        "url": "https://guba.eastmoney.com/list,003039.html",
+        "time": "12-23 00:00",
+        "rank": 26
+      },
+      {
+        "title": "九阳股份(002242) 涨停（小家电·消费复苏·题材待确认）",
+        "url": "https://guba.eastmoney.com/list,002242.html",
+        "time": "12-23 00:00",
+        "rank": 28
+      },
+      {
+        "title": "*ST春兴(002547) 涨停（ST股·重组预期·题材待确认）",
+        "url": "https://guba.eastmoney.com/list,002547.html",
+        "time": "12-23 00:00",
+        "rank": 29
+      },
+      {
+        "title": "ST联光(600363) 涨停（ST股·光通信·题材待确认）",
+        "url": "https://guba.eastmoney.com/list,600363.html",
+        "time": "12-23 00:00",
+        "rank": 30
+      },
+      {
+        "title": "中创环保(300056) 涨停（环保·水处理·题材待确认）",
+        "url": "https://guba.eastmoney.com/list,300056.html",
+        "time": "12-23 00:00",
+        "rank": 31
+      },
+      {
+        "title": "三星新材(603578) 涨停（题材待确认）",
+        "url": "https://guba.eastmoney.com/list,603578.html",
+        "time": "12-23 00:00",
+        "rank": 33
+      }
+    ],
+    "东方财富人气榜": [
+      {
+        "title": "天融信 人气榜第1名",
+        "url": "https://guba.eastmoney.com/list,002212.html",
+        "time": "12-28 21:13",
+        "rank": 1
+      },
+      {
+        "title": "神州信息 人气榜第2名",
+        "url": "https://guba.eastmoney.com/list,000555.html",
+        "time": "12-28 21:13",
+        "rank": 2
+      },
+      {
+        "title": "秦川机床 人气榜第3名",
+        "url": "https://guba.eastmoney.com/list,000837.html",
+        "time": "12-28 21:13",
+        "rank": 3
+      },
+      {
+        "title": "浙江东方 人气榜第4名",
+        "url": "https://guba.eastmoney.com/list,600120.html",
+        "time": "12-28 21:13",
+        "rank": 4
+      },
+      {
+        "title": "国光电器 人气榜第5名",
+        "url": "https://guba.eastmoney.com/list,002045.html",
+        "time": "12-28 21:13",
+        "rank": 5
+      },
+      {
+        "title": "东方海洋 人气榜第6名",
+        "url": "https://guba.eastmoney.com/list,002086.html",
+        "time": "12-28 21:13",
+        "rank": 6
+      },
+      {
+        "title": "永鼎股份 人气榜第7名",
+        "url": "https://guba.eastmoney.com/list,600105.html",
+        "time": "12-28 21:13",
+        "rank": 7
+      },
+      {
+        "title": "启明星辰 人气榜第8名",
+        "url": "https://guba.eastmoney.com/list,002439.html",
+        "time": "12-28 21:13",
+        "rank": 8
+      }
+    ],
+    "华尔街见闻": [
+      {
+        "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+        "url": "https://wallstreetcn.com/articles/3789040",
+        "time": "12-28 21:13",
+        "rank": 1
+      },
+      {
+        "title": "华尔街见闻早餐FM-Radio | 2026年12月28日",
+        "url": "https://wallstreetcn.com/articles/3788963",
+        "time": "12-28 21:13",
+        "rank": 2
+      },
+      {
+        "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+        "url": "https://wallstreetcn.com/articles/3789038",
+        "time": "12-28 21:13",
+        "rank": 3
+      },
+      {
+        "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+        "url": "https://wallstreetcn.com/articles/3789000",
+        "time": "12-28 21:13",
+        "rank": 4
+      },
+      {
+        "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+        "url": "https://wallstreetcn.com/articles/3788982",
+        "time": "12-28 21:13",
+        "rank": 5
+      },
+      {
+        "title": "《环球时报》评Anthropic正变成“人类公敌”：贪婪双标暴露自私，“焚书取材”损害文明",
+        "url": "https://wallstreetcn.com/articles/3788998",
+        "time": "12-28 21:13",
+        "rank": 6
+      },
+      {
+        "title": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略",
+        "url": "https://wallstreetcn.com/articles/3789045",
+        "time": "12-28 21:13",
+        "rank": 7
+      },
+      {
+        "title": "科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%",
+        "url": "https://wallstreetcn.com/articles/3789012",
+        "time": "12-28 21:13",
+        "rank": 8
+      }
+    ],
+    "财联社": [
+      {
+        "title": "特朗普称美军已对古巴发动精确打击",
+        "url": "https://www.cls.cn/detail/2574388",
+        "time": "12-28 21:13",
+        "rank": 1
+      },
+      {
+        "title": "1月22日前有黑天鹅？趁华尔街过圣诞 有人布下一场“惊天赌局”！",
+        "url": "https://www.cls.cn/detail/2574055",
+        "time": "12-28 21:13",
+        "rank": 2
+      },
+      {
+        "title": "特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？",
+        "url": "https://www.cls.cn/detail/2574532",
+        "time": "12-28 21:13",
+        "rank": 3
+      },
+      {
+        "title": "银企直连高危漏洞成攻击对象！多家银行发布资金安全风险提示，部分国有大行近期开展排查",
+        "url": "https://www.cls.cn/detail/2574202",
+        "time": "12-28 21:13",
+        "rank": 4
+      },
+      {
+        "title": "外交部：敦促美方停止将经贸和科技问题政治化、武器化",
+        "url": "https://www.cls.cn/detail/2574383",
+        "time": "12-28 21:13",
+        "rank": 5
+      },
+      {
+        "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
+        "url": "https://www.cls.cn/detail/2574638",
+        "time": "12-28 21:13",
+        "rank": 6
+      },
+      {
+        "title": "今年券商跟投谁赚最多？33亿本金浮盈95亿，3家强势领先",
+        "url": "https://www.cls.cn/detail/2574654",
+        "time": "12-28 21:13",
+        "rank": 7
+      },
+      {
+        "title": "【焦点复盘】科创50缩量跌1.83%，两市成交额刷新1年半地量，网络安全概念持续站上风口",
+        "url": "https://www.cls.cn/detail/2574553",
+        "time": "12-28 21:13",
+        "rank": 8
+      }
+    ],
+    "今日头条": [
+      {
+        "title": "中方强烈谴责美对古巴动武",
+        "url": "https://www.toutiao.com/trending/7722408732537343529/",
+        "time": "12-28 21:13",
+        "rank": 1
+      },
+      {
+        "title": "中方回应特朗普称台湾为中国一部分",
+        "url": "https://www.toutiao.com/trending/7723946394256261174/",
+        "time": "12-28 21:13",
+        "rank": 2
+      },
+      {
+        "title": "提升全民科学素质实施方案来了",
+        "url": "https://www.toutiao.com/trending/7723816473710084139/",
+        "time": "12-28 21:13",
+        "rank": 3
+      },
+      {
+        "title": "古巴：将对美国予以军事回应",
+        "url": "https://www.toutiao.com/trending/7724317581431016986/",
+        "time": "12-28 21:13",
+        "rank": 4
+      },
+      {
+        "title": "A股尾盘又爆天量",
+        "url": "https://www.toutiao.com/trending/7724243805273145866/",
+        "time": "12-28 21:13",
+        "rank": 5
+      },
+      {
+        "title": "媒体：演员终将回归普通职业",
+        "url": "https://www.toutiao.com/trending/7724219827699614217/",
+        "time": "12-28 21:13",
+        "rank": 6
+      },
+      {
+        "title": "古巴首都哈瓦那上空冒出滚滚白烟",
+        "url": "https://www.toutiao.com/trending/7724256549253791780/",
+        "time": "12-28 21:13",
+        "rank": 7
+      },
+      {
+        "title": "京沪高铁开进4小时 哪些航司受冲击",
+        "url": "https://www.toutiao.com/trending/7724306943069654571/",
+        "time": "12-28 21:13",
+        "rank": 8
+      }
+    ],
+    "雪球": [
+      {
+        "title": "智谱",
+        "url": "https://xueqiu.com/s/02513",
+        "time": "12-28 21:13",
+        "rank": 1
+      },
+      {
+        "title": "绿地控股",
+        "url": "https://xueqiu.com/s/SH600606",
+        "time": "12-28 21:13",
+        "rank": 2
+      },
+      {
+        "title": "万科A",
+        "url": "https://xueqiu.com/s/SZ000002",
+        "time": "12-28 21:13",
+        "rank": 3
+      },
+      {
+        "title": "英伟达",
+        "url": "https://xueqiu.com/s/NVDA",
+        "time": "12-28 21:13",
+        "rank": 4
+      },
+      {
+        "title": "MINIMAX-W",
+        "url": "https://xueqiu.com/s/00100",
+        "time": "12-28 21:13",
+        "rank": 5
+      },
+      {
+        "title": "中际旭创",
+        "url": "https://xueqiu.com/s/SZ300308",
+        "time": "12-28 21:13",
+        "rank": 6
+      },
+      {
+        "title": "九阳股份",
+        "url": "https://xueqiu.com/s/SZ002242",
+        "time": "12-28 21:13",
+        "rank": 7
+      },
+      {
+        "title": "电科网安",
+        "url": "https://xueqiu.com/s/SZ002268",
+        "time": "12-28 21:13",
+        "rank": 8
+      }
+    ],
+    "韭研公社": [
+      {
+        "title": "钴的隐秘博弈：美国对古巴战略意图与关键矿产供应链深度解析",
+        "url": "https://www.jiuyangongshe.com/a/20g35m6kgqa",
+        "time": "12-28 20:27",
+        "rank": 0
+      },
+      {
+        "title": "清朗浦江·公社打击吹票等不良行为专帖",
+        "url": "https://www.jiuyangongshe.com/a/74f858f640b24deebec8116dc4f9e766",
+        "time": "09-01 21:41",
+        "rank": 0
+      },
+      {
+        "title": "风电叶片和AI服务器，为什么在抢同一块布？",
+        "url": "https://www.jiuyangongshe.com/a/1j0426c55g3",
+        "time": "12-28 21:11",
+        "rank": 0
+      },
+      {
+        "title": "12月28 日题材和个股新增核心逻辑精华总结和提炼",
+        "url": "https://www.jiuyangongshe.com/a/4etyyf2np3w",
+        "time": "12-28 20:56",
+        "rank": 0
+      },
+      {
+        "title": "12月28日 韭研AI晚间热门点评",
+        "url": "https://www.jiuyangongshe.com/a/3ybzt5wpjfj",
+        "time": "12-28 20:53",
+        "rank": 0
+      },
+      {
+        "title": "12.28新闻联播",
+        "url": "https://www.jiuyangongshe.com/a/2ze1gk3caam",
+        "time": "12-28 20:44",
+        "rank": 0
+      },
+      {
+        "title": "机器人金属零部件加工耗材：切削刀具市场格局梳理",
+        "url": "https://www.jiuyangongshe.com/a/20g35tm5p3e",
+        "time": "12-28 20:32",
+        "rank": 0
+      },
+      {
+        "title": "12月28日晚间公告",
+        "url": "https://www.jiuyangongshe.com/a/11j4v1mu8l7",
+        "time": "12-28 20:20",
+        "rank": 0
+      }
+    ]
+  },
+  "deep_dive": [
+    {
+      "rank": 1,
+      "theme": "古巴",
+      "keyword": "古巴",
+      "theme_hint": "古巴",
+      "source": "热点归纳",
+      "reason": "近6h 17 条 / 上升分 2.833",
+      "rise": 2.833,
+      "hot": 17,
+      "type": "a_share",
+      "total_fetched": 134,
+      "hits_total": 12,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [
+        [
+          "今日头条",
+          "IncompleteRead: IncompleteRead(7656 bytes read, 520 more expected)"
+        ]
+      ],
+      "hits": [
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "古巴"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "古巴"
+        },
+        {
+          "title": "全面战备！古巴宣布将军事回应美军打击，总统誓言击退任何侵略",
+          "url": "https://wallstreetcn.com/articles/3789045",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "古巴"
+        },
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34802212",
+          "source": "澎湃·时政",
+          "time": "",
+          "matched": "古巴"
+        },
+        {
+          "title": "特朗普称有机会“解放古巴”，古巴国家主席：绝不会投降",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34801428",
+          "source": "澎湃·时政",
+          "time": "",
+          "matched": "古巴"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "theme": "特朗普",
+      "keyword": "特朗普",
+      "theme_hint": "特朗普",
+      "source": "热点归纳",
+      "reason": "近6h 9 条 / 上升分 1.5",
+      "rise": 1.5,
+      "hot": 9,
+      "type": "a_share",
+      "total_fetched": 134,
+      "hits_total": 7,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [
+        [
+          "今日头条",
+          "IncompleteRead: IncompleteRead(7325 bytes read, 851 more expected)"
+        ]
+      ],
+      "hits": [
+        {
+          "title": "特朗普称美军已对古巴发动精确打击",
+          "url": "https://www.cls.cn/detail/2574388",
+          "source": "财联社热门",
+          "time": "",
+          "matched": "特朗普"
+        },
+        {
+          "title": "特朗普下令突袭古巴！军事对抗65年来罕见升级 全球市场如何反应？",
+          "url": "https://www.cls.cn/detail/2574532",
+          "source": "财联社热门",
+          "time": "",
+          "matched": "特朗普"
+        },
+        {
+          "title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”",
+          "url": "https://wallstreetcn.com/articles/3789040",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "特朗普"
+        },
+        {
+          "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+          "url": "https://wallstreetcn.com/articles/3789000",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "特朗普"
+        },
+        {
+          "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "url": "https://wallstreetcn.com/articles/3788982",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "特朗普"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "theme": "对古巴",
+      "keyword": "对古巴",
+      "theme_hint": "对古巴",
+      "source": "热点归纳",
+      "reason": "近6h 7 条 / 上升分 1.167",
+      "rise": 1.167,
+      "hot": 7,
+      "type": "a_share",
+      "total_fetched": 134,
+      "hits_total": 12,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [
+        [
+          "今日头条",
+          "IncompleteRead: IncompleteRead(4920 bytes read, 3256 more expected)"
+        ]
+      ],
+      "hits": [
+        {
+          "title": "伊朗外长谴责美国对古巴发动军事打击。伊朗外交部长阿拉格齐12月28日在社交媒体上发文说，美国对古巴发动军事打击“非法且毫无正当理由”。阿拉格齐说，美国对古...",
+          "url": "https://www.huxiu.com/moment/1308497.html",
+          "source": "虎嗅·商业财经",
+          "time": "Mon, 28 Dec 2026 13:09:11",
+          "matched": "对古巴"
+        },
+        {
+          "title": "古巴外长：美国袭击造成设施受损、引发火灾。古巴外交部长罗德里格斯28日在社交媒体上发表声明说，当地时间当天凌晨3时10分（北京时间15时10分）许，美军飞机袭...",
+          "url": "https://www.huxiu.com/moment/1308494.html",
+          "source": "虎嗅·商业财经",
+          "time": "Mon, 28 Dec 2026 12:58:28",
+          "matched": "对古巴"
+        },
+        {
+          "title": "古巴称将对任何侵略行为作出强有力回应，正在落实必要措施。古巴外交部长罗德里格斯通过其社交媒体发布古巴政府声明，称当地时间28日凌晨3时10分左右，美军飞机...",
+          "url": "https://www.huxiu.com/moment/1308490.html",
+          "source": "虎嗅·商业财经",
+          "time": "Mon, 28 Dec 2026 12:31:34",
+          "matched": "对古巴"
+        },
+        {
+          "title": "巴西谴责美国对古巴发动军事袭击，呼吁立即停止敌对行动。当地时间12月28日，巴西外交部发表声明称，巴西政府以最强烈的措辞谴责美国对古巴发动的军事袭击，指出...",
+          "url": "https://www.huxiu.com/moment/1308480.html",
+          "source": "虎嗅·商业财经",
+          "time": "Mon, 28 Dec 2026 12:07:49",
+          "matched": "对古巴"
+        },
+        {
+          "title": "马克龙：美国对古巴采取军事行动违反国际法。当地时间12月28日，法国总统马克龙在社交媒体上发文表示，美国对古巴采取的军事行动违反国际法，法方对此深表遗憾，...",
+          "url": "https://www.huxiu.com/moment/1308477.html",
+          "source": "虎嗅·商业财经",
+          "time": "Mon, 28 Dec 2026 12:04:16",
+          "matched": "对古巴"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "theme": "银行·高股息防守",
+      "keyword": "银行/高股息防守/金融/券商/券商/保险/牛市/A股/指数",
+      "theme_hint": "银行·高股息防守 / 金融/券商",
+      "source": "题材分析师",
+      "reason": "主线确认期 | 动量55 | 逆势红盘+资金避险抱团",
+      "rise": null,
+      "hot": null,
+      "type": "a_share",
+      "total_fetched": 193,
+      "hits_total": 36,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [],
+      "hits": [
+        {
+          "title": "营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？",
+          "url": "https://wallstreetcn.com/articles/3789029",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "IPO"
+        },
+        {
+          "title": "35万亿高点回落，收益腰斩！2026年银行理财走过真净值完整大考，行业迈入组合收益时代",
+          "url": "https://www.cls.cn/detail/2574595",
+          "source": "财联社深度·公告",
+          "time": "",
+          "matched": "银行"
+        },
+        {
+          "title": "今年券商跟投谁赚最多？33亿本金浮盈95亿，3家强势领先",
+          "url": "https://www.cls.cn/detail/2574654",
+          "source": "财联社深度·公告",
+          "time": "",
+          "matched": "券商"
+        },
+        {
+          "title": "年终盘点|上半年算力硬件狂欢，下半年红利资产主导高低切，一文看懂2026年A股热炒题材",
+          "url": "https://www.cls.cn/detail/2574628",
+          "source": "财联社深度·公告",
+          "time": "",
+          "matched": "A股"
+        },
+        {
+          "title": "港股收盘 | 三大指数集体收跌 海运港口和基建股逆势走强",
+          "url": "https://www.cls.cn/detail/2574386",
+          "source": "财联社深度·公告",
+          "time": "",
+          "matched": "指数"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "theme": "港口航运·高股息",
+      "keyword": "港口航运/高股息",
+      "theme_hint": "港口航运·高股息",
+      "source": "题材分析师",
+      "reason": "主线确认期 | 动量50 | 逆势红盘+高股息低波动",
+      "rise": null,
+      "hot": null,
+      "type": "a_share",
+      "total_fetched": 225,
+      "hits_total": 57,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [],
+      "hits": [
+        {
+          "title": "SCFI集装箱运价指数连涨三周 航运供需格局持续改善",
+          "url": "https://www.sse.net.cn/index/scfi/20261121.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-11-21",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "2026年1-10月全国港口吞吐量统计：集装箱同比增长5.2% 创历史同期新高",
+          "url": "https://www.chinaports.com/statistics/20261118.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-11-18",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "中远海能 三季报业绩说明会/集运运力部署/高股息分红政策",
+          "url": "https://www.coscoenergy.com/investor/",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-11-22",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "招商轮船 油运+集运双轮驱动/船队结构优化/投资者关系互动易回复",
+          "url": "https://www.cmhi.com.cn/ir/",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-11-21",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "宁波舟山港 10月集装箱吞吐量创单月新高/智慧港口建设进展",
+          "url": "https://www.portnbzj.com/news/20261120.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-11-20",
+          "matched": "题材专项源"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "theme": "证金持股·央企改革",
+      "keyword": "证金持股/央企改革",
+      "theme_hint": "证金持股·央企改革",
+      "source": "题材分析师",
+      "reason": "主线确认期 | 动量45 | 机构抱团+央企估值提升",
+      "rise": null,
+      "hot": null,
+      "type": "a_share",
+      "total_fetched": 177,
+      "hits_total": 13,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [],
+      "hits": [
+        {
+          "title": "ETF连续举牌创造历史，又8家上市公司被动增持到举牌",
+          "url": "https://api3.cls.cn/share/article/2568445?app=&os=android&sv=851",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "长八甲火箭成功发射卫星互联网低轨32组卫星",
+          "url": "http://www.sasac.gov.cn/n2588025/n2588119/c36388438/content.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-12-22",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "加快AI应用落地 山东省属企业激活发展新动能",
+          "url": "http://www.sasac.gov.cn/n2588025/n2588129/c36387938/content.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-12-22",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "经济日报：央企资产总额首超百万亿元",
+          "url": "http://www.sasac.gov.cn/n2588025/n2588139/c36395327/content.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-12-23",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "中海油服董事长刘建忠荣获上市公司杰出领军人物大奖",
+          "url": "https://www.cosl.com.cn/xwgg/gsxw/202612/t20261204_123618.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-12-04",
+          "matched": "题材专项源"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "theme": "消费·黄酒葡萄酒",
+      "keyword": "消费/黄酒葡萄酒/消费电子/端侧AI/消费电子/端侧AI/AI手机/AI眼镜/可穿戴",
+      "theme_hint": "消费·黄酒葡萄酒 / 消费电子/端侧AI",
+      "source": "题材分析师",
+      "reason": "启动期 | 动量40 | 消费修复预期+涨速异动",
+      "rise": null,
+      "hot": null,
+      "type": "a_share",
+      "total_fetched": 517,
+      "hits_total": 349,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [],
+      "hits": [
+        {
+          "title": "苏州天脉经营近况更新：Q4苹果VC良率拐点已现，",
+          "url": "https://www.jiuyangongshe.com/a/243715d3f6424038ad488ee10f98e219",
+          "source": "韭研公社",
+          "time": "Mon, 28 Dec 2026 08:39:43",
+          "matched": "苹果"
+        },
+        {
+          "title": "零售业，比谁更懂“拿捏”刚需消费｜预见2027新动能",
+          "url": "https://www.cls.cn/detail/2574637",
+          "source": "财联社深度·公告",
+          "time": "",
+          "matched": "消费"
+        },
+        {
+          "title": "英韧科技回复首轮问询：AI SSD部分性能优于华为 固态硬盘销售增速有望高于市场整体",
+          "url": "https://www.cls.cn/detail/2574617",
+          "source": "财联社深度·公告",
+          "time": "",
+          "matched": "华为"
+        },
+        {
+          "title": "【前11个月消费品以旧换新带动销售超2.2万亿元】商务部发布的数据显示，1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比增长2.5%。1-11月，消费品以旧换新带动相关商品销售超2.2万亿元，惠及超2.8亿人次。",
+          "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/560468328070701056/1",
+          "source": "新华财经",
+          "time": "2026-12-23 09:32:54",
+          "matched": "消费"
+        },
+        {
+          "title": "2026年1-9月出口简报",
+          "url": "https://www.cheaa.org/contents/117/13617.html",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-11-14",
+          "matched": "题材专项源"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "theme": "蜜雪冰城概念·新消费预期",
+      "keyword": "蜜雪冰城概念/新消费预期",
+      "theme_hint": "蜜雪冰城概念·新消费预期",
+      "source": "题材分析师",
+      "reason": "启动期 | 动量38 | 新股上市预期+消费复苏",
+      "rise": null,
+      "hot": null,
+      "type": "a_share",
+      "total_fetched": 174,
+      "hits_total": 10,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [],
+      "hits": [
+        {
+          "title": "中国烹饪协会 - 餐饮行业数据、连锁标准、供应链协同",
+          "url": "http://www.ccasnet.com.cn",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "冰山冷热 - 工业制冷商用冷冻龙头、万店扩张冷链需求受益",
+          "url": "https://www.bingshan.com",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "中国连锁经营协会官网 - 餐饮连锁标准、下沉市场报告、蜜雪冰城案例收录",
+          "url": "http://www.ccfa.org.cn",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "上海海融食品科技股份有限公司 - 植脂奶油行业标准起草单位、蜜雪冰城供应链核心",
+          "url": "https://www.hiroad.sh.cn",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "",
+          "matched": "题材专项源"
+        },
+        {
+          "title": "2026零售CEO闭门会在沪举行",
+          "url": "https://mp.weixin.qq.com/s/X21hMGgqG4ZHg49oaYvpgw",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-11",
+          "matched": "题材专项源"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "theme": "化工·环氧丙烷涨价",
+      "keyword": "化工/环氧丙烷涨价/资源/周期/黄金/铜/稀土/有色/煤炭",
+      "theme_hint": "化工·环氧丙烷涨价 / 资源/周期",
+      "source": "题材分析师",
+      "reason": "启动期 | 动量35 | 原材料涨价传导+供给端收紧",
+      "rise": null,
+      "hot": null,
+      "type": "a_share",
+      "total_fetched": 238,
+      "hits_total": 78,
+      "channels": [
+        "韭研公社",
+        "财联社热门",
+        "财联社深度·公告",
+        "华尔街见闻",
+        "澎湃·时政",
+        "今日头条",
+        "通达信资讯",
+        "新华财经要闻",
+        "题材专项网站(行业+公司)",
+        "虎嗅·商业财经"
+      ],
+      "errors": [],
+      "hits": [
+        {
+          "title": "美国对古巴开打 黄金白银为何不涨",
+          "url": "https://www.toutiao.com/trending/7724322952853851667/",
+          "source": "今日头条",
+          "time": "",
+          "matched": "黄金"
+        },
+        {
+          "title": "《汽车行业“十五五”技术标准体系建设方案》发布。建设方案》提出了未来五年汽车标准化工作目标，到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配...",
+          "url": "https://www.huxiu.com/moment/1308478.html",
+          "source": "虎嗅·商业财经",
+          "time": "Mon, 28 Dec 2026 12:06:16",
+          "matched": "化工"
+        },
+        {
+          "title": "美国对古巴发动军事打击，美股期指盘前短线跳水、科技股普跌，原油上涨，现货黄金跌破3600",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "source": "华尔街见闻",
+          "time": "",
+          "matched": "黄金"
+        },
+        {
+          "title": "【中经社信号】“单机智能”跃迁“场景智能” 智能化工程机械迈向大规模商业化落地",
+          "url": "https://bm.cnfic.com.cn/sharing/share/articleDetail/558764602268688384/1",
+          "source": "新华财经",
+          "time": "2026-12-23 15:07:55",
+          "matched": "化工"
+        },
+        {
+          "title": "中国工业气体工业协会：工业气体/特种气体/氢能 行业标准与市场行情 会员名录",
+          "url": "http://www.cigia.org.cn",
+          "source": "WebFetch | 2026-12-23 16:33:30 新增 47 条",
+          "time": "2026-12-03",
+          "matched": "题材专项源"
+        }
+      ]
+    }
+  ]
+}
